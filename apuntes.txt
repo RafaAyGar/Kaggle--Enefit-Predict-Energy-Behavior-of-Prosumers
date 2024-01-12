@@ -1,0 +1,3 @@
+
+
+- Hay 638 valores únicos en la columna data_block_id del fichero train.csv. En el de clients son los mismo ids pero 2 valores únicos menos, que son los dos primeros, el 0 y el 1.
